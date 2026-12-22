@@ -1,6 +1,6 @@
 {
   "name": "gladys-mailgun",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "private": true,
   "description": "Gladys Assistant external integration for Mailgun: email notifications, scene triggers on delivery events, dashboard widgets.",
   "type": "module",
